@@ -10,19 +10,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.skool.com/earlyaidopters/about">
-    <img src="docs/images/btn_early_ai_dopters.png" alt="Get the maintained version on Early AI-dopters" width="360"/>
-  </a>
-</p>
-
-<p align="center">
-  <sub>
-    The GitHub repo is the v1 teachable artifact. The actively-maintained build with new features, fixes, and supporting workflows lives in the <a href="https://www.skool.com/earlyaidopters/about">Early AI-dopters</a> community.
-  </sub>
-</p>
-
-<p align="center">
-  <a href="https://www.skool.com/earlyaidopters/about"><img src="https://img.shields.io/badge/Community-Early%20AI--dopters-000000?style=for-the-badge&logoColor=white" alt="Early AI-dopters"/></a>
   <a href="https://github.com/promptadvisers/claudex"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="https://github.com/promptadvisers/claudex/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-3DA639?style=for-the-badge" alt="MIT"/></a>
 </p>
@@ -43,8 +30,6 @@ Claudex is a developer tool. You'll be comfortable with it if:
 - You already use **Claude Code** (Anthropic's official CLI).
 - You're okay running a few terminal commands to install dependencies.
 - You have a **ChatGPT Plus, Pro, Team, or Enterprise** account (Codex authenticates against that).
-
-If "terminal", "slash command", or "CLI" feel foreign, you'll get more value from the [Early AI-dopters community](https://www.skool.com/earlyaidopters/about), where this stuff gets taught with hand-holding instead of from a README.
 
 ---
 
